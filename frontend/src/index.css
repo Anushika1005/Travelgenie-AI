@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172d38;
+  background: #f5f0e7;
+
+  --navy: #102d43;
+  --teal: #247989;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a,
+button,
+input {
+  outline-offset: 5px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.page-section {
+  scroll-margin-top: 88px;
+}
+
+.home-background {
+  background-image:
+    linear-gradient(
+      rgba(242, 237, 223, 0.28),
+      rgba(16, 45, 67, 0.28)
+    ),
+  url("/images/home-new.jpeg");
+  background-position: center;
+  background-size: cover;
+}
+
+.explore-background {
+  background-image:
+    linear-gradient(
+      rgba(242, 237, 223, 0.28),
+      rgba(16, 45, 67, 0.28)
+    ),
+    url("/images/explore-background.png");
+  background-position: center;
+  background-size: cover;
+}
+
+.map-background {
+  background-image:
+    linear-gradient(
+      rgba(250, 247, 239, 0.12),
+      rgba(250, 247, 239, 0.12)
+    ),
+    url("/images/map-background.png");
+  background-position: center;
+  background-size: cover;
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.8rem 1.4rem;
+  border-radius: 0.55rem;
+  background: var(--navy);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 180ms ease;
+}
+
+.primary-button:hover {
+  background: #1b4c64;
+}
+
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid rgba(16, 45, 67, 0.16);
+  border-radius: 0.55rem;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--navy);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.secondary-button:hover {
+  background: #f1f5f9;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
