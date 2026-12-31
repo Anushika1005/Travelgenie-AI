@@ -5,11 +5,8 @@ destination recommendations, itinerary generation, and accommodation suggestions
 and user-friendly solution for managing travel experiences.
 
 Tech Stack
-
 Frontend: React.js, Vite, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3
-
 Backend (Planned): Python, FastAPI, PostgreSQL, Supabase
-
 AI Integration (Planned):AI-based itinerary generation and personalized travel recommendations.
 
 Frontend Development (Implemented)
@@ -51,7 +48,7 @@ TravelGenieAI
 └── AI Integration (Planned)
     ├── Itinerary Generation
     └── Travel Recommendations
-```text
+```
 
 Key Features
 - Responsive and user-friendly interface.
