@@ -31,6 +31,8 @@ Backend Development (Planned)
 - Trip Management: Enable users to create, retrieve, update, and manage their saved travel plans.
 
 Project Architecture
+
+```text
 TravelGenieAI
 │
 ├── Frontend
@@ -49,6 +51,7 @@ TravelGenieAI
 └── AI Integration (Planned)
     ├── Itinerary Generation
     └── Travel Recommendations
+```text
 
 Key Features
 - Responsive and user-friendly interface.
